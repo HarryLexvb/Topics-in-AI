@@ -18,6 +18,8 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
+import utils.transport
+import utils.session
 # Cargar los datos
 df = pd.read_csv('creditcard_2023.csv')
 # Mostrar las primeras filas para verificar la carga
